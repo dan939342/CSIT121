@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>How is Web Crytography Level 2 Used? - Dan939342</title>
+</head>
+<body>
+    <header>
+        <div class="topnav" id="myTopnav">
+            <a href="index.html">What is it?</a>
+            <a href="why.html">Why is it important?</a>
+            <a href="how.html" class="active">How is it used?</a>
+            <a href="sources.html">Sources</a>
+            <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+                <i class="fa fa-bars"></i>
+            </a>
+        </div>
+
+        <h1>
+            Web Cryptography Level 2 - Dan939342
+        </h1>
+    </header>
+   <main>
+    <article>
+      <section id="module02">
+        
+
+        <h2>How is Web Cryptography Level 2 Used?</h2>
+        <p>
+          SubtleCrypto methods return Promises, so you write your code with async/await or .then() (Nießen, 2020). The only synchronous method is crypto.getRandomValues(), which you'd use for generating random nonces, zero values, or salts, encrypted values. The spec requires support for algorithms like AES-GCM, RSA-OAEP, ECDSA, Ed25519, X25519, SHA-2 family hashes, and HKDF key derivation (W3C, 2025). MDN documents each method with working examples. This is where you should start if you need to implement something cyptographically specific (Mozilla, 2024). Cloudflare also exposes the same API in its Workers runtime, so the same code you'd write for a browser tab can also run the edge for CDNs and while caching without changes (Cloudflare, 2026). One limitation that was noticed is that there's no streaming support, so processing very large files is less efficient than it would be in Node.js (Nießen, 2020). Based on this information, you should not use Web Cryptography Level 2 for audio video use cases.
+        </p>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    CSIT 121 - <span id="dan939342">Dan939342</span>
+    <a href="https://ccbcmd.edu">CCBC Essex Student.</a>
+  </footer>
+
+</body>
+</html>
