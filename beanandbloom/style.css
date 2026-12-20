@@ -1,0 +1,322 @@
+/* The side navigation menu */
+.sidebar {
+  margin: 0;
+  padding: 0;
+  width: 200px;
+  background-color: white;
+  position: fixed;
+  height: 100%;
+  overflow: auto;
+}
+
+/* Sidebar links */
+.sidebar a {
+  display: block;
+  color: black;
+  padding: 16px;
+  text-decoration: none;
+}
+
+/* Active/current link */
+.sidebar a.active {
+  background-color: #9edec3;
+  color: black;
+}
+
+/* Links on mouse-over */
+.sidebar a:hover:not(.active) {
+  background-color: #5b3924;
+  color: white;
+}
+
+/* Page content. The value of the margin-left property should match the value of the sidebar's width property */
+div.content {
+  margin-left: 200px;
+  padding: 1px 16px;
+  height: 1000px;
+}
+
+/* On screens that are less than 700px wide, make the sidebar into a topbar */
+@media screen and (max-width: 700px) {
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+  }
+  .sidebar a {float: left;}
+  div.content {margin-left: 0;}
+}
+
+/* On screens that are less than 400px, display the bar vertically, instead of horizontally */
+@media screen and (max-width: 400px) {
+  .sidebar a {
+    text-align: center;
+    float: none;
+  }
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* unvisited link */
+a:link {
+  color: black;
+}
+
+/* visited link */
+a:visited {
+  color: black;
+}
+
+/* mouse over link */
+a:hover {
+  color: #f2f2f2;
+}
+
+/* selected link */
+a:active {
+  color: white;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: #333;
+}
+
+header {
+    padding: 30px;
+    background-color: #f4c27a;
+    color: #f2f2f2;
+    text-align: center;
+}
+
+header h1 {
+    margin: 8px;
+}
+
+header p {
+    margin: 8px;
+}
+
+nav {
+    overflow: hidden;
+    background-color: white;
+}
+
+nav a {
+    float: left;
+    display: block;
+    padding: 16px 22px;
+    color: #f2f2f2;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: #f4c27a;
+}
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.intro {
+    padding: 25px;
+    background-color: white;
+    border: 2px solid #5b3924;
+    text-align: center;
+    color: #5b3924;
+}
+
+
+.intro h2 {
+    color: #5b3924;
+}
+
+.intro img {
+    max-width: 100%;
+    height: auto;
+    margin-top: 15px;
+}
+
+.menu {
+    margin-top: 25px;
+    padding: 25px;
+    background-color: white;
+    border: 2px solid #5b3924;
+    overflow: hidden;
+}
+
+.menu h2 {
+    color: #5b3924;
+    text-align: center;
+}
+
+.menu-item {
+    float: left;
+    width: 31.33%;
+    margin: 1%;
+    padding: 20px;
+    background-color: #f4c27a;
+    border: 1px solid #5b3924;
+}
+
+.menu-item h3 {
+    display: block;
+    margin: 10px 0;
+    color: #5b3924;
+}
+
+.menu-item p {
+    display: block;
+    margin: 10px 0;
+}
+
+.menu-item strong {
+    display: block;
+    margin: 10px 0;
+    color: #8b4d25;
+}
+
+footer {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #382317;
+    color: white;
+    text-align: center;
+}
+
+.contact-button {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            padding: 12px 20px;
+            background-color: #c56b2d;
+            color: white;
+            text-decoration: none;
+            border: 2px solid #5b3924;
+        }
+
+        @media screen and (max-width: 768px) {
+            .menu-item {
+                width: 48%;
+            }
+
+            nav a {
+                padding: 14px;
+            }
+        }
+
+        @media screen and (max-width: 500px) {
+            header {
+                padding: 20px;
+            }
+
+            main {
+                width: 94%;
+            }
+
+            nav a {
+                float: none;
+                text-align: center;
+            }
+
+            .menu-item {
+                float: none;
+                width: 100%;
+                margin: 10px 0;
+            }
+
+            .contact-button {
+                right: 10px;
+                bottom: 10px;
+            }
+        }
+
+        .intro h2,
+        .menu h2 {
+            color: #5b3924;
+        }
+
+        .menu-item h3,
+        .menu-item strong {
+            color: #8b4d25;
+        }
+
+        header h1,
+        header p {
+            text-align: center;
+        }
+
+body {
+  background-image: url("background1.jpg");
+  background-position: center;
+  background-size: 100%;
+  background-repeat: no-repeat;
+  background-color: #9edec3;
+}
+
+.intro {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.intro img {
+  width: 200px;
+  height: auto;
+  border-radius: 8px;
+}   
+
+html {
+  font-family: sans-serif;
+}
+
+table {
+  border-collapse: collapse;
+  border: 2px solid white;
+  letter-spacing: 1px;
+  font-size: 0.8rem;
+}
+
+td,
+th {
+  border: 1px solid white;
+  padding: 10px 20px;
+}
+
+th {
+  background-color: rgb(235 235 235);
+}
+
+td {
+  text-align: center;
+}
+
+tr:nth-child(even) td {
+  background-color: #9edec3;
+}
+
+tr:nth-child(odd) td {
+  background-color: #c56b2d;
+}
+
+caption {
+  padding: 10px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+iframe {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
